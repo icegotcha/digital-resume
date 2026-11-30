@@ -11,6 +11,12 @@
 	},
 	"projects": [
 		{
+			"name": "Soulcoachbycal.com",
+			"details": "An event and workshop booking and community management platform built with React and Supabase, integrated with Stripe for payment processing, including credit/debit cards and PromptPay. Hosted on Lovable.",
+			"url": "soulcoachbycal.com",
+			"hide": false
+		},
+		{
 			"name": "Knowlats.dev",
 			"details": "Personal knowledge base platform built with Astro, Svelte, TailwindCSS, and Markdown.",
 			"url": "knowlats.dev",
@@ -58,7 +64,7 @@
 		},
 		{
 			"section": "Backend:",
-			"details": "Node.js, Express.js, Nest.js, Spring Boot, GraphQL, MySQL, PostgreSQL, Redis, OpenAPI / Swagger"
+			"details": "Node.js, Express.js, Nest.js, Spring Boot, GraphQL, MySQL, PostgreSQL, Redis, Supabase, OpenAPI / Swagger"
 		},
 		{
 			"section": "Testing:",
@@ -82,10 +88,26 @@
 		},
 		{
 			"section": "AI Tools:",
-			"details": "Claude Code, Github Copilot, Oz Agent (Warp Terminal), CodeRabbit (Code Review)"
+			"details": "AI Tools: Claude Code, CodeRabbit (Code Review), Lovable"
 		}
 	],
 	"workExperiences": [
+		{
+			"company": "Soulcoach by Cal",
+			"position": "Full-stack Developer (Community Project)",
+			"url": "https://soulcoachbycal.com",
+			"years": ["2026", "Present"],
+			"details": [
+				"Develop and maintain a production event booking, payment, membership, and community management platform using React, TypeScript, Supabase, and PostgreSQL.",
+				"Design and implement transactional backend workflows with atomic database locking, temporary seat reservations, idempotency, and server-side validation to prevent race conditions and inconsistent payment states.",
+				"Integrate Stripe card and PromptPay payments, including webhook processing, payment status synchronization, and refund workflows.",
+				"Design and implement pricing, discount, and referral systems, including membership-based pricing, redemption lifecycles, commission tracking, payout management, and post-refund reconciliation.",
+				"Implement booking cancellation and customer credit workflows to support event rebooking and administrative financial operations.",
+				"Develop host onboarding, workshop management, participant check-in, and administrative workflows with role-based access control and PostgreSQL Row-Level Security (RLS).",
+				"Optimize application performance through code splitting, asset compression, caching, and reduced database operations, reducing the initial JavaScript bundle from 1.72 MB to 0.30 MB.",
+				"Collaborate directly with stakeholders to analyze requirements, prioritize technical tasks, and maintain production reliability."
+			]
+		},
 		{
 			"position": "Senior Frontend Developer",
 			"company": "Bitkub Blockchain Technology Co.,Ltd.",
