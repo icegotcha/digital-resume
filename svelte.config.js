@@ -8,10 +8,10 @@ const config = {
 	preprocess: [vitePreprocess({})],
 
 	kit: {
-		// Deployed on Vercel. Pin the serverless functions to the Node 20 runtime.
+		// Deployed on Vercel. Pin the serverless functions to the Node 24 runtime.
 		// See https://kit.svelte.dev/docs/adapter-vercel for more options.
 		adapter: adapter({
-			runtime: 'nodejs20.x'
+			runtime: 'nodejs24.x'
 		})
 	}
 };
