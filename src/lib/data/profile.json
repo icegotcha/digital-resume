@@ -12,7 +12,7 @@
 	"projects": [
 		{
 			"name": "Soulcoachbycal.com",
-			"details": "An event and workshop booking and community management platform built with React and Supabase, integrated with Stripe for payment processing, including credit/debit cards and PromptPay. Hosted on Lovable.",
+			"details": " A community management platform supporting workshop bookings, wellness services, memberships, online payments, and financial reporting. Built with React, TypeScript, Tailwind CSS, Supabase, PostgreSQL, and Stripe, and hosted on Lovable.",
 			"url": "soulcoachbycal.com",
 			"hide": false
 		},
@@ -98,14 +98,14 @@
 			"url": "https://soulcoachbycal.com",
 			"years": ["2026", "Present"],
 			"details": [
-				"Develop and maintain a production event booking, payment, membership, and community management platform using React, TypeScript, Supabase, and PostgreSQL.",
-				"Design and implement transactional backend workflows with atomic database locking, temporary seat reservations, idempotency, and server-side validation to prevent race conditions and inconsistent payment states.",
-				"Integrate Stripe card and PromptPay payments, including webhook processing, payment status synchronization, and refund workflows.",
-				"Design and implement pricing, discount, and referral systems, including membership-based pricing, redemption lifecycles, commission tracking, payout management, and post-refund reconciliation.",
-				"Implement booking cancellation and customer credit workflows to support event rebooking and administrative financial operations.",
-				"Develop host onboarding, workshop management, participant check-in, and administrative workflows with role-based access control and PostgreSQL Row-Level Security (RLS).",
-				"Optimize application performance through code splitting, asset compression, caching, and reduced database operations, reducing the initial JavaScript bundle from 1.72 MB to 0.30 MB.",
-				"Collaborate directly with stakeholders to analyze requirements, prioritize technical tasks, and maintain production reliability."
+				"Built and maintained a production community platform with approximately 300 registered users using React, TypeScript, Vite, and Tailwind CSS, supporting workshop bookings, memberships, and online payments.",
+				"Integrated Stripe Checkout and Webhooks with 15-minute seat reservations, automatic seat release, payment verification, and refund handling.",
+				"Developed flexible business rules for membership benefits, promotional discounts, referral commissions, customer eligibility, and booking credits using Supabase and PostgreSQL.",
+				"Implemented a payment ledger and redesigned revenue calculations to improve financial data accuracy, transaction traceability, and historical payment reporting.",
+				"Designed transactional workflows using Supabase Edge Functions and PostgreSQL, applying concurrency control to maintain data consistency across bookings, payments, refunds, commissions, and credit balances.",
+				"Implemented authentication and role-based access control using Supabase Auth, Google OAuth, and Row Level Security (RLS) for customers, event hosts, and administrators.",
+				"Improved frontend performance and maintainability through reusable components, separation of business logic, and optimized data fetching and caching with TanStack Query.",
+				"Managed database migrations, code refactoring, automated testing with Vitest, and production releases using Lovable and AI-assisted development workflows."
 			]
 		},
 		{
